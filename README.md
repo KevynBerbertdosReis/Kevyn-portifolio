@@ -66,7 +66,7 @@ kevyn-portfolio/
 
 I'm open to junior Full Stack opportunities in Italy and across the EU.
 
-📧 your.email@example.com
+📧 dosreiskevyn@gmail.com
 💼 LinkedIn: https://www.linkedin.com/in/kevyn-berbert-dos-reis
 🐙 GitHub: https://github.com/KevynBerbertdosReis
 
