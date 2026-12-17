@@ -45,10 +45,43 @@ header .navegacao-primaria{
 }
 
 .section-div{
+    background-color: #000;
     display: grid;
     grid-template-columns: 1fr 1fr;
     justify-content: space-around;
     align-items: center;
     gap: 60px;
     padding: 60px;
+}
+
+.section-div div{
+    margin-top: 120px;
+    align-self: start;
+    display: grid;
+    gap: 30px;
+}
+
+.section-div div h2{
+    font-family: 'Poppins';
+    font-weight: 600;
+    color: #f7f7f7
+}
+
+.section-div div p{
+    font-family: 'Poppins';
+    font-weight: 200;
+    color: #f7f7f7;
+    
+}
+
+.section-div div a{
+    justify-self: start;
+    color:#fff;
+    padding: 15px 40px;
+    border-radius: 5px;
+    border: 2px solid white;
+}
+
+.section-div img{
+    max-width: 100%;
 }
